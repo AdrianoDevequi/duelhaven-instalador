@@ -3,7 +3,7 @@
 Aqui fica só o instalador do **Duelhaven**, um jogo de arena, campo de batalha e aventura em 3D. O código do jogo não está neste repositório.
 
 - **Página do jogo:** <https://duelhaven-production.up.railway.app>
-- **Baixar:** o instalador vai aparecer em [Releases](https://github.com/AdrianoDevequi/duelhaven-instalador/releases). Por enquanto, jogue pelo navegador: a conta é a mesma.
+- **Baixar:** [Duelhaven-Instalador.exe](https://github.com/AdrianoDevequi/duelhaven-instalador/releases/latest/download/Duelhaven-Instalador.exe) (1,7 GB). A conta é a mesma do navegador.
 
 ## Como instalar
 
